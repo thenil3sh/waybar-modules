@@ -1,7 +1,7 @@
 # Pomodoro Timer
 <p>
-  <img srcset src="../assets/basic.avif" width=46.6% />
-  <img srcset src="../assets/session_over.avif" width=50% />
+  <img srcset src="assets/basic.avif" width=46.6% />
+  <img srcset src="assets/session_over.avif" width=50% />
 </p>
 
 This crate provides two modules, 
